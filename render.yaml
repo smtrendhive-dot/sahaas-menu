@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sahaas-menu
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /tmp/sahaas-menu-data
+      - key: MASTER_ADMIN_PASSWORD
+        sync: false

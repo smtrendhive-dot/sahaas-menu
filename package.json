@@ -1,0 +1,1 @@
+{"description":"Sahaas Menu — multi-cafe QR menu, ordering, game, spin wheel and loyalty web app. Zero npm dependencies.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"sahaas-menu","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
